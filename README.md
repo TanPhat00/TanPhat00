@@ -1,11 +1,11 @@
 <!-- WEATHER_FORECAST_START -->
 # 🌤️ Thời tiết hiện tại — Hồ Chí Minh
 
-### 🌡️ 31.2°C &nbsp; | &nbsp; ☁️ Patchy rain nearby
+### 🌡️ 26.1°C &nbsp; | &nbsp; ☁️ Clear
 
-💧 Độ ẩm: **64%** &nbsp; | &nbsp; 💨 Gió: **6.1 km/h**
+💧 Độ ẩm: **85%** &nbsp; | &nbsp; 💨 Gió: **5.8 km/h**
 
-🕐 **Cập nhật:** 2026-12-11 10:57
+🕐 **Cập nhật:** 2026-12-12 03:22
 <!-- WEATHER_FORECAST_END -->
 
 ---
