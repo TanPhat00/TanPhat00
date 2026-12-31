@@ -3,9 +3,9 @@
 
 ### 🌡️ 25.0°C &nbsp; | &nbsp; ☁️ Cloudy
 
-💧 Độ ẩm: **89%** &nbsp; | &nbsp; 💨 Gió: **4.0 km/h**
+💧 Độ ẩm: **89%** &nbsp; | &nbsp; 💨 Gió: **6.1 km/h**
 
-🕐 **Cập nhật:** 2026-12-31 02:57
+🕐 **Cập nhật:** 2026-12-31 07:46
 <!-- WEATHER_FORECAST_END -->
 
 ---
